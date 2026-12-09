@@ -6,7 +6,7 @@ from sqlalchemy.orm import Session
 from app import models  # noqa: F401
 from app.config import settings
 from app.database import Base, engine, get_db
-from app.routers import auth, problems, submissions, topics
+from app.routers import auth, problems, stats, submissions, topics
 
 
 @asynccontextmanager
@@ -26,6 +26,7 @@ app.include_router(auth.router)
 app.include_router(topics.router)
 app.include_router(problems.router)
 app.include_router(submissions.router)
+app.include_router(stats.router)
 
 
 @app.get("/health", tags=["System"])
