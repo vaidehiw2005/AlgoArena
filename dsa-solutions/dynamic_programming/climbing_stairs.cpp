@@ -2,7 +2,7 @@
  * Problem: Climbing Stairs
  * Approach: Space-optimized Fibonacci DP: ways(n) = ways(n - 1) + ways(n - 2).
  * Time Complexity:  O(n)
- * Space Complexity: O(1)
+ * Space Complexity: O(1)    
  */
 #include <iostream>
 
