@@ -44,5 +44,5 @@ int main() {
     for (int i = 0; i < n; ++i) {
         cout << "Node " << i << ": dist=" << dist[i] << "\n";
     }
-    return 0;
+    return 0;             
 }
