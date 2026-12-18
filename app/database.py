@@ -5,7 +5,7 @@ from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 from app.config import settings
 
 # pool_pre_ping=True tests connections before checkout so stale connections
-# after database restarts don't cause 500 errors.
+# after database restarts don't cause 500 errors.  
 engine = create_engine(settings.database_url, pool_pre_ping=True)
 
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
