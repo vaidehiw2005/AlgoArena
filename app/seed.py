@@ -218,7 +218,7 @@ def main() -> None:
         seed_database(db)
         print("AlgoArena database seeded successfully (idempotent).")
     finally:
-        db.close()
+        db.close()   
 
 
 if __name__ == "__main__":
