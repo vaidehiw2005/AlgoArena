@@ -2,7 +2,7 @@
  * Problem: Merge Intervals
  * Approach: Sort intervals by start time, then merge overlapping ranges greedily.
  * Time Complexity:  O(n log n) — dominated by sorting n intervals.
- * Space Complexity: O(n) — output vector stores merged intervals (O(log n) sort stack).
+ * Space Complexity: O(n) — output vector stores merged intervals (O(log n) sort stack).  
  */
 #include <algorithm>
 #include <iostream>
