@@ -8,7 +8,7 @@
 #include <iostream>
 #include <vector>
 
-using namespace std;
+using namespace std;  
 
 vector<vector<int>> mergeIntervals(vector<vector<int>> intervals) {
     if (intervals.empty()) return {};
